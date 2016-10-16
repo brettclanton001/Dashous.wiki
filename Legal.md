@@ -1,6 +1,9 @@
 ## Legal Concerns
 
-## Resources
+## TOS Reference Material
 * [Craigslist's TOS](http://www.craigslist.org/about/terms.of.use)
 * [Localbitcoin's TOS](https://localbitcoins.com/terms_of_service/)
-* [Know your Customer](https://en.wikipedia.org/wiki/Know_your_customer)
+
+## Legal Regulations that _could_ apply to Dashous
+* [Know Your Customer](https://en.wikipedia.org/wiki/Know_your_customer)
+* [Anti-Money Laundering](http://www.finra.org/industry/aml)
