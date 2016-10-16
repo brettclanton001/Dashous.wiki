@@ -5,3 +5,4 @@
 ## Legal Regulations that _could_ apply to Dashous
 * [Know Your Customer](https://en.wikipedia.org/wiki/Know_your_customer)
 * [Anti-Money Laundering](http://www.finra.org/industry/aml)
+* [Anti-Money Laundering by region](https://en.wikipedia.org/wiki/Money_laundering#Anti-money_laundering_measures_by_region)
