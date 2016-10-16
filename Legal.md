@@ -8,6 +8,7 @@
 * [Anti-Money Laundering by region](https://en.wikipedia.org/wiki/Money_laundering#Anti-money_laundering_measures_by_region)
   * Cash transactions $10,000 or more must be reported to the United States Department of the Treasury.  ( Even if broken up into many smaller transactions. )
   * Additionally, financial institutions must report transaction on a Suspicious Activity Report (SAR) that they deem "suspicious", defined as a knowing or suspecting that the funds come from illegal activity or disguise funds from illegal activity, that it is structured to evade BSA requirements or appears to serve no known business or apparent lawful purpose; or that the institution is being used to facilitate criminal activity.
+* [Suspicious Activity Report](https://en.wikipedia.org/wiki/Suspicious_activity_report)
 
 ## Actions Dashous should take to help Dashous users to operate within the law.
 * TOS
