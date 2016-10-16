@@ -1,0 +1,6 @@
+## Timeclock
+
+For the MVP / features covered in [the Dash Proposal](https://dashcentral.org/p/localbitcoins4dash), I will be logging my hours spent on the project publicly.
+
+* 10/16
+  * 3:15pm - XXX
