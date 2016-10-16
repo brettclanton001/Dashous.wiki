@@ -11,6 +11,7 @@
 * [Suspicious Activity Report](https://en.wikipedia.org/wiki/Suspicious_activity_report)
     * The report is filed with that country's financial crime enforcement unit, which is typically a specialist agency designed to collect and analyse transactions and report these to relevant law enforcement units.
     * The financial institution is not allowed to inform the client or the parties to the transaction that a SAR has been lodged.
+* [Currency Transaction Report](https://en.wikipedia.org/wiki/Currency_transaction_report)
 
 ## Actions Dashous should take to help Dashous users to operate within the law.
 * TOS
