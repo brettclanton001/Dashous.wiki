@@ -1,5 +1,3 @@
-## Legal Concerns
-
 ## TOS Reference Material
 * [Craigslist's TOS](http://www.craigslist.org/about/terms.of.use)
 * [Localbitcoin's TOS](https://localbitcoins.com/terms_of_service/)
