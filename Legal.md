@@ -11,4 +11,4 @@
 
 ## Actions Dashous should take to help Dashous users to operate within the law.
 * TOS
-  * Instruct the seller to do their own doe diligence on the customers that they transact with.  They should follow KYC regulation by obtaining copies of the customer's driver's license, and asking about the source of the cash.
+  * Instruct the seller to do their own doe diligence on the customers that they transact with.  They should follow KYC regulation by obtaining copies of the customer's driver's license, and asking about the source of the cash.  This information will not be reported to Dashous.
