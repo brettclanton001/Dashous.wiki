@@ -6,3 +6,4 @@
 * [Know Your Customer](https://en.wikipedia.org/wiki/Know_your_customer)
 * [Anti-Money Laundering](http://www.finra.org/industry/aml)
 * [Anti-Money Laundering by region](https://en.wikipedia.org/wiki/Money_laundering#Anti-money_laundering_measures_by_region)
+  * Transactions $10,000 or more must be reported to the United States Department of the Treasury.
