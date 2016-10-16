@@ -16,3 +16,4 @@
   * Instruct the seller not to process exchange orders larger than $10,000, even if broken up into multiple transactions.
   * Instruct the seller to report suspicious customers / activity.
     * The report is filed with that country's financial crime enforcement unit, which is typically a specialist agency designed to collect and analyse transactions and report these to relevant law enforcement units.
+    * The financial institution is not allowed to inform the client or the parties to the transaction that a SAR has been lodged.
