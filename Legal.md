@@ -15,4 +15,4 @@
   * Instruct the seller to do their own due diligence on the customers that they transact with.  They should follow KYC regulation by obtaining copies of the customer's driver's license, and asking about the source of the cash.  This information will not be reported to Dashous.  Instead, the seller would keep it in their own files in case they are ever formally asked for that information.
   * Instruct the seller not to process exchange orders larger than $10,000, even if broken up into multiple transactions.
   * Instruct the seller to report suspicious customers / activity.
-    * Report to whom?
+    * The report is filed with that country's financial crime enforcement unit, which is typically a specialist agency designed to collect and analyse transactions and report these to relevant law enforcement units.
