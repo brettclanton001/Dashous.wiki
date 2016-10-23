@@ -6,7 +6,7 @@ For the MVP / features covered in [the Dash Proposal](https://dashcentral.org/p/
   * 3:15pm - 4:40pm
   * 5:05pm - 5:41pm
   * 6:25pm - 7:29pm
-* 10/23/2016 ~ 2.5 hours on Feature Roadmap / misc
+* 10/23/2016 ~ 2.5 hours on Feature Roadmap / Legal
   * 1:10pm - 2:00pm
   * 2:00pm - 2:40pm - AML / KYC compliance research
   * 3:18pm - 4:20pm
