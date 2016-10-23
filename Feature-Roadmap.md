@@ -3,7 +3,7 @@
 * User Accounts
   * Anonymity is desired
     * Requiring email address conflicts with this.
-      * But there are other reasons for requiring email addresses, see "Trade Requests Anti-Spam".
+      * But there are other reasons for requiring email addresses, see "Trade Requests".
 
 * Trade Requests
   * Dashous should be ignorant of the details of the interaction
@@ -41,7 +41,6 @@
 * User Profiles
   * Name
   * Avatar
-  * City/Country ( needed?  location could be exclusive to trade requests )
   * Trade Request(s)
   * Reputation
     * trade count
