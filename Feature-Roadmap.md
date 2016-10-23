@@ -38,6 +38,7 @@
     * technically does not need to be part of the MVP, but it was promised in the proposal
   * Profile Details
   * location of trade
+  * number of trades processed for this request
 
 * User Profiles
   * Name
@@ -56,9 +57,48 @@
       * then the email addresses are shared
       * and both users can rate the other
       * the trade requester will be encouraged not to enter a trade with someone that has a bad reputation
+  * view trade page for any state ( pending, in progress, declined, reviewed, etc )
 
 * Reputation Algorithm
   * outgoing rating from poorly rated users should be ignored?
+
+* Notifications
+  * pending trades
+    * for you to accept/decline
+    * for someone else to accept/decline
+
+* User stories
+  * Search First User signup
+    * I land on the homepage
+    * I search for local trade requests
+    * I find one I like, review it, and click "Sign up to respond"
+    * I enter my email address and password
+    * ( I validate my email???? )
+    * I confirm that I want to respond to a trade request.
+      * I enter a message??
+    * I see this pending trade.
+    * I receive an email from Dashous connecting me with the other user because he/she accepted the trade
+    * I communicate directly with this person, and trade in person
+    * I can rate this trade in Dashous
+  * I create a trade request
+    * I land on the homepage
+    * I search for local trade requests
+    * I don't see one I like
+    * I click "sign up to create"
+    * I enter my email address and password
+    * ( I validate my email???? )
+    * I see form to create a pending trade request
+      * Enter the address of my local coffee shop
+      * choose a profit margin
+      * is there a minium, or maximum?
+    * I submit the trade request
+    * I see a message telling me that my trade is live
+    * I see a notification that there is a response to my trade
+      * This notification includes a message??
+    * I accept the response and create a "trade"
+    * I receive an email from Dashous connecting me and the trade request responder
+    * I communicate directly with this person, and trade in person
+    * I can rate this trade in Dashous
 
 ## V2 Features Ideas
 
