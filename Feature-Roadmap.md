@@ -20,7 +20,7 @@
   * Anti-Spam
     * One active Trade Request per user
 
-* Trade Search ( "look for a trade" )
+* Trade Request Search ( "look for a trade request" )
   * Homepage feature
   * html5 location request
   * automatically
@@ -43,10 +43,18 @@
 * User Profiles
   * Name
   * Avatar
-  * Trade Request(s)
+  * Active Trade Request(s)
   * Reputation
     * trade count
     * reputation score
+
+* Responses
+  * when one user wants to create a trade from a trade request, this is a "response"
+  * when a response is accepted, a "trade" is created.
+  * responses (may) have a message attached
+  * better names:
+    * acknowledgment
+    * counter
 
 * Trades
   * created when two users agree to connect
@@ -103,7 +111,8 @@
 ## V2 Features Ideas
 
 * ability to "friend' or "like" other profiles, to make it easier to find them and interact with them again
-* actual reviews on profiles
+* ability to counter-offer a trade request
+* ability to write a reveiw when rating a trade
 
 ## Future Monetization Ideas
 
