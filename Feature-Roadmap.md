@@ -112,7 +112,7 @@
 
 * ability to "friend' or "like" other profiles, to make it easier to find them and interact with them again
 * ability to counter-offer a trade request
-* ability to write a reveiw when rating a trade
+* ability to write a review when rating a trade
 
 ## Future Monetization Ideas
 
