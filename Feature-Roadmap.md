@@ -7,7 +7,7 @@
 
 * Trade Requests
   * Dashous should be ignorant of the details of the interaction
-    * I specifically don't want to know "when" a transaction will take place.  I don't want the gov to be able to force me to give up enough information to operate "sting" operations.
+    * I specifically don't want to know "when" a transaction will take place.
     * Requiring / validating email addresses helps here.  The users can have all of their interaction separate from Dashous.
     * In the future, perhaps built-in encrypted chat could fulfill this need.  Then the users may not need to provide email addresses.
   * Define profit margin
@@ -35,6 +35,7 @@
 
 * View Trade Request Page
   * current exchange rate
+    * technically does not need to be part of the MVP, but it was promised in the proposal
   * Profile Details
   * location of trade
 
