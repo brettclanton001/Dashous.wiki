@@ -8,5 +8,5 @@ For the MVP / features covered in [the Dash Proposal](https://dashcentral.org/p/
   * 6:25pm - 7:29pm
 * 10/23/2016 ~ 2.5 hours on Feature Roadmap / misc
   * 1:10pm - 2:00pm
-  * 2:00pm - 2:40pm - Chat with Robert@Dash.org about AML / KYC
+  * 2:00pm - 2:40pm - AML / KYC compliance research
   * 3:18pm - 4:20pm
