@@ -55,6 +55,7 @@
   * better names:
     * acknowledgment
     * counter
+    * offer
 
 * Trades
   * created when two users agree to connect
