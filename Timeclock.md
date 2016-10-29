@@ -3,10 +3,14 @@
 For the MVP / features covered in [the Dash Proposal](https://dashcentral.org/p/localbitcoins4dash), I will be logging my hours spent on the project publicly.
 
 * 10/16/2016 ~ 3 hours on Legal Research
-  * 3:15pm - 4:40pm
-  * 5:05pm - 5:41pm
-  * 6:25pm - 7:29pm
+  * 3:15 PM - 4:40 PM
+  * 5:05 PM - 5:41 PM
+  * 6:25 PM - 7:29 PM
 * 10/23/2016 ~ 2.5 hours on Feature Roadmap / Legal
-  * 1:10pm - 2:00pm
-  * 2:00pm - 2:40pm - AML / KYC compliance research
-  * 3:18pm - 4:20pm
+  * 1:10 PM - 2:00 PM
+  * 2:00 PM - 2:40 PM - AML / KYC compliance research
+  * 3:18 PM - 4:20 PM
+* 10/29/2016 ~ 5 hours on UI/UX Design
+  * 10:50 AM - 1:50 PM
+  * 3:30 PM - 4:30 PM
+  * 5:50 PM - 6:40 PM
