@@ -4,6 +4,8 @@
 
 This is a WIP design, it shows the general style / color scheme / layout that I will be starting with.
 
+This UI design came from my friend [Bhargavi](https://dribbble.com/bhargavik).  She's an amazing designer with some (small) amounts of free time that she will often spend doing freelance work.
+
 ## UX approach
 
 The entire focus of the application will be to find other people to trade with.  So heavy emphasis will be placed on search tools, and the trade approval process.
