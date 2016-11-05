@@ -14,3 +14,5 @@ For the MVP / features covered in [the Dash Proposal](https://dashcentral.org/p/
   * 10:50 AM - 1:50 PM
   * 3:30 PM - 4:30 PM
   * 5:50 PM - 6:40 PM
+* 11/05/2016
+  * 9:30 AM - 11:00 AM - foundation of app
