@@ -28,4 +28,4 @@ For the MVP / features covered in [the Dash Proposal](https://dashcentral.org/p/
 * 11/25/2016 ~ 1 hours on coding
   * 9:45 AM - 10:55 AM
 * 11/27/2016 ~ 4 hours on coding
-  * 9:58 AM - 1:26 PM
+  * 9:58 AM - 2:03 PM
