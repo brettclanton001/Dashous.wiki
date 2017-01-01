@@ -37,7 +37,7 @@ For the MVP / features covered in [the Dash Proposal](https://dashcentral.org/p/
 * 12/04/2016
   * 8:10 AM - 10:00 AM
   * 11:20 AM - 12:45 PM
-4:58 PM	6:30 PM
+  * 4:58 PM - 6:30 PM
 * 12/17/2016
   * 8:24 AM - 11:15 AM
 * 12/18/2016
