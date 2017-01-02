@@ -5,5 +5,6 @@ For the MVP / features covered in [the Dash Proposal](https://dashcentral.org/p/
 * Domains
   * Dashous.com - $13.20
   * Dashous.co.uk - $7.35
+  * Wildcard Cert -
 * Legal
   * Dashous LLC - $347.95
