@@ -8,5 +8,6 @@ For the MVP / features covered in [the Dash Proposal](https://dashcentral.org/p/
   * Wildcard Cert -
 * Legal
   * Dashous LLC - $347.95
+  * TOS and Privacy templates from contractology.com - $25
 * Hosting
   * 1x professional Dyno $25/mo starting Dec 31st
