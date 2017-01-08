@@ -5,7 +5,10 @@ For the MVP / features covered in [the Dash Proposal](https://dashcentral.org/p/
 * Domains
   * Dashous.com - $13.20
   * Dashous.co.uk - $7.35
-  * Wildcard Cert for 3 years from cheapsslsecurity.com - $147
+  * Wildcard Cert - $147
+    * Comodo PositiveSSL Wildcard Certificate
+    * for 3 years
+    * from cheapsslsecurity.com
 * Legal
   * Dashous LLC - $347.95
   * TOS and Privacy templates from contractology.com - $25
