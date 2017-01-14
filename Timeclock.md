@@ -51,3 +51,20 @@ For the MVP / features covered in [the Dash Proposal](https://dashcentral.org/p/
 * 12/31/2016
   * 9:00 AM - 11:10 AM
   * 1:00 PM - 2:00 PM
+* 1/1/2017
+  * 8:51 AM - 11:50 AM
+  * 1:00 PM - 1:50 PM
+  * 5:30 PM - 6:15 PM
+* 1/2/2017
+  * 9:15 AM - 12:36 PM
+  * 7:44 PM - 8:56 PM
+* 1/7/2017
+  * 2:11 PM - 5:00 PM
+* 1/8/2017
+  * 10:39 AM - 2:40 PM
+  * 3:11 PM - 3:29 PM
+  * 4:48 PM - 6:00 PM
+* 1/10/2017
+  * 4:45 PM - 6:31 PM
+* 1/11/2017 *** MVP released ***
+  * I'm stopping time logging :)
