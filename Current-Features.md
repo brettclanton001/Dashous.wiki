@@ -56,3 +56,6 @@
   * The Trade Request setting defines the "sale price" information for that Trade Request
 * Currently, all data is coming from an external resource: https://www.cryptocompare.com/
 * Currencies currently supported: USD, GBP, CAD, CNY, EUR, JPY, MYR, PLN, RUB
+
+## Donations
+* Donations are accepted. ( to date no donations have been received ;)
