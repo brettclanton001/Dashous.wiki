@@ -16,7 +16,7 @@
   * Location ( street address )
   * Trade Type ( buying or selling )
   * Accepted Currency ( US Dollars, British Pounds, etc )
-  * Percentage Profit ( If I set this to 10, and the current exchange rate is $10.00, that would mean I'm selling Dash for $11.00 each )
+  * Percentage Profit ( If I set this to 10%, and the current exchange rate is $10.00, that would mean I'm selling Dash for $11.00 each )
 * Trade Requests can be activated and deactivated
   * There is a limit of 2 active Trade Requests per User
 
@@ -49,3 +49,10 @@
   * This is counted as a "trade" on both users' profile pages
   * both parties will be given access to the others email address
   * both parties can review the experience as "Positive" or "Negative"
+
+## Exchange Rate Information
+* Preferences can be set at both the User level, and the Trade Request level
+  * The User setting is for the persistent exchange rate information at the top-right of the app
+  * The Trade Request setting defines the "sale price" information for that Trade Request
+* Currently, all data is coming from an external resource: https://www.cryptocompare.com/
+* Currencies currently supported: USD, GBP, CAD, CNY, EUR, JPY, MYR, PLN, RUB
