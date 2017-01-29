@@ -8,3 +8,8 @@ git push heroku master
 echo Setting $hash_name to $hash
 heroku config:set $hash_name=$hash -a dashous
 ```
+
+## Reason
+I sometimes deploy things that don't change the UI in any way.  I still like to verify when the site is updated with this recent change.  So adding this allows me to confirm when a deploy is live.
+
+I also think it will come in handy for troubleshooting / support issues in the future.  A screenshot of an issue will also tell me exactly what code state caused it.
